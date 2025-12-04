@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#list {
+    margin-top: 20px;
+    padding-left: 0;
+}
+
+.item {
+    list-style: none;
+    padding: 8px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f3f3f3;
+    border-radius: 6px;
+}
+
+.item span {
+    flex: 1;
+}
+
+.item.done span {
+    text-decoration: line-through;
+    color: green;
+    font-weight: bold;
+}
+
+.item button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 18px;
+}
